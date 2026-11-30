@@ -1,0 +1,1 @@
+This is a command tool to manage notes
