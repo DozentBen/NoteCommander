@@ -1,5 +1,7 @@
+using Models.Interfaces;
+
 namespace Models;
-class Note
+class Note : INote
 {
     // properties
     public virtual string Content {get; set;}
@@ -34,7 +36,7 @@ class Note
          return $"Titel: {Title}\nInhalt: {Content}\nDatum: {_date}";
     }
 
-    public Note Copy(string newTitle)
+    public INote Copy(string newTitle)
     {
         return null;
     }

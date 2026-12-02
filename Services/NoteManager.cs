@@ -1,18 +1,18 @@
-using Models;
+using Models.Interfaces;
 using Spectre.Console;
 
 namespace Services;
 
 class NoteManager
 {
-    private List<Note> _notesList = new List<Note>();
+    private List<INote> _notesList = new List<INote>();
 
-    public void AddNote(Note note)
+    public void AddNote(INote note)
     {
         _notesList.Add(note);
     }
 
-    public void Delete(Note note)
+    public void Delete(INote note)
     {
         //TODO: implement method
     }
@@ -38,7 +38,7 @@ class NoteManager
         AnsiConsole.Write(table);
     }
 
-    public Note GetNote(int index)
+    public INote GetNote(int index)
     {
         //TODO: implement method
         return null;
