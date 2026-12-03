@@ -1,7 +1,7 @@
 using Models.Interfaces;
 
 namespace Models;
-class Note : INote
+public class Note : INote
 {
     // properties
     public virtual string Content {get; set;}

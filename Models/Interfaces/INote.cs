@@ -1,5 +1,5 @@
 namespace Models.Interfaces;
-interface INote
+public interface INote
 {
     public string Title {get; set;}
 
