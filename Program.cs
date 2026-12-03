@@ -1,5 +1,15 @@
-﻿using Models;
+﻿using Exceptions;
+using Models;
 using Services;
+
+AppDomain.CurrentDomain.UnhandledException += 
+(sender, args) =>
+{
+    Exception ex = (Exception)args.ExceptionObject;
+
+    Console.WriteLine("Ein unbehandelter Fehler ist aufgetreten.");
+    Console.WriteLine(ex.Message);
+};
 
 var manager = new NoteManager();
 
@@ -45,7 +55,14 @@ while (weitereNotiz)
     }
 
     // Notiz in den Notiz-Speicher legen:
-    manager.AddNote(inputNote);
+    try
+    {        
+        manager.AddNote(inputNote);
+    }
+    catch (TitleExistsException)
+    {
+        Console.WriteLine("Der Titel exisitiert bereits. Notiz kann nicht angelegt werden.");
+    }
 
     Console.WriteLine();
     manager.Display();

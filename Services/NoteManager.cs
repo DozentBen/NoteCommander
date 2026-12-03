@@ -1,3 +1,4 @@
+using Exceptions;
 using Models.Interfaces;
 using Spectre.Console;
 
@@ -9,6 +10,12 @@ class NoteManager
 
     public void AddNote(INote note)
     {
+        var titleExists = _notesList.Any(theNote => theNote.Title == note.Title);
+        if(titleExists)
+        {
+            throw new TitleExistsException();
+        }
+        
         _notesList.Add(note);
     }
 
