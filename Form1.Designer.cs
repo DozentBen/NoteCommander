@@ -96,6 +96,7 @@ partial class Form1
         checkBoxTodos.TabIndex = 3;
         checkBoxTodos.Text = "Mit Todos";
         checkBoxTodos.UseVisualStyleBackColor = true;
+        checkBoxTodos.CheckedChanged += checkBoxTodos_CheckedChanged;
         // 
         // textBoxTodoTitle
         // 
