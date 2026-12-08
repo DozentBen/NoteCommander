@@ -57,6 +57,7 @@ partial class Form1
         // textBoxTitle
         // 
         textBoxTitle.Location = new Point(237, 3);
+        textBoxTitle.MaxLength = 20;
         textBoxTitle.Name = "textBoxTitle";
         textBoxTitle.Size = new Size(229, 31);
         textBoxTitle.TabIndex = 1;
@@ -140,6 +141,7 @@ partial class Form1
         buttonAddNote.TabIndex = 8;
         buttonAddNote.Text = "Neu Notiz";
         buttonAddNote.UseVisualStyleBackColor = true;
+        buttonAddNote.Click += buttonAddNote_Click;
         // 
         // Form1
         // 

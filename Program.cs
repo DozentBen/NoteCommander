@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Services;
+using System;
 using System.Windows.Forms;
 
 AppDomain.CurrentDomain.UnhandledException += 
@@ -11,6 +12,6 @@ AppDomain.CurrentDomain.UnhandledException +=
 };
 
 ApplicationConfiguration.Initialize();
-Application.Run(new Form1());
+Application.Run(new Form1(new NoteManager()));
 
 

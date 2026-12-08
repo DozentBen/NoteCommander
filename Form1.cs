@@ -1,9 +1,14 @@
+using Services;
 using System.Windows.Forms;
+using Microsoft.VisualBasic;
 
 public partial class Form1 : Form
 {
-    public Form1()
+    private NoteManager _noteManager;
+
+    public Form1(NoteManager noteManager)
     {
+        _noteManager = noteManager;
         InitializeComponent();
         enableTodoControls(false);
         checkBoxTodos.Checked = false;
@@ -22,4 +27,20 @@ public partial class Form1 : Form
         buttonDeleteTodo.Enabled = enable;
     }
 
+    private void buttonAddNote_Click(object sender, EventArgs e)
+    {
+        var title = Interaction.InputBox("Geben Sie den Titel der Notiz ein:", "Neue Notiz", "Titel");
+        if(title.Length < 5)
+        {
+            MessageBox.Show("Der Titel muss mindestens 5 Zeichen lang sein.", "Fehler", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            return;
+        }
+
+        if (!string.IsNullOrEmpty(title))
+        {
+            textBoxTitle.Text = title;
+        }
+        checkBoxTodos.Checked = false;
+        enableTodoControls(false);
+    }
 }

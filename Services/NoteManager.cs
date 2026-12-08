@@ -4,7 +4,7 @@ using Spectre.Console;
 
 namespace Services;
 
-class NoteManager
+public class NoteManager
 {
     private List<INote> _notesList = new List<INote>();
 
