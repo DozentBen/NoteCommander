@@ -4,159 +4,159 @@ partial class Form1
 
     private void InitializeComponent()
     {
-        listView1 = new ListView();
-        tableLayoutPanel1 = new TableLayoutPanel();
-        label1 = new Label();
-        textBox1 = new TextBox();
-        label2 = new Label();
-        richTextBox1 = new RichTextBox();
-        checkedListBox1 = new CheckedListBox();
-        checkBox1 = new CheckBox();
-        textBox2 = new TextBox();
-        button1 = new Button();
-        button2 = new Button();
-        button3 = new Button();
-        button4 = new Button();
-        tableLayoutPanel1.SuspendLayout();
+        listViewNotes = new ListView();
+        tableLayoutNote = new TableLayoutPanel();
+        labelTitle = new Label();
+        textBoxTitle = new TextBox();
+        labelNote = new Label();
+        richTextBoxNote = new RichTextBox();
+        checkedListBoxTodos = new CheckedListBox();
+        checkBoxTodos = new CheckBox();
+        textBoxTodoTitle = new TextBox();
+        buttonAddTodo = new Button();
+        buttonDeleteTodo = new Button();
+        buttonDeleteNote = new Button();
+        buttonAddNote = new Button();
+        tableLayoutNote.SuspendLayout();
         SuspendLayout();
         // 
-        // listView1
+        // listViewNotes
         // 
-        listView1.Location = new Point(12, 6);
-        listView1.Name = "listView1";
-        listView1.Size = new Size(213, 520);
-        listView1.TabIndex = 0;
-        listView1.UseCompatibleStateImageBehavior = false;
+        listViewNotes.Location = new Point(12, 6);
+        listViewNotes.Name = "listViewNotes";
+        listViewNotes.Size = new Size(233, 520);
+        listViewNotes.TabIndex = 0;
+        listViewNotes.UseCompatibleStateImageBehavior = false;
         // 
-        // tableLayoutPanel1
+        // tableLayoutNote
         // 
-        tableLayoutPanel1.ColumnCount = 2;
-        tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
-        tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
-        tableLayoutPanel1.Controls.Add(label1, 0, 0);
-        tableLayoutPanel1.Controls.Add(textBox1, 1, 0);
-        tableLayoutPanel1.Controls.Add(label2, 0, 1);
-        tableLayoutPanel1.Controls.Add(richTextBox1, 1, 1);
-        tableLayoutPanel1.Location = new Point(232, 7);
-        tableLayoutPanel1.Name = "tableLayoutPanel1";
-        tableLayoutPanel1.RowCount = 2;
-        tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 19.2156868F));
-        tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 80.78432F));
-        tableLayoutPanel1.Size = new Size(469, 255);
-        tableLayoutPanel1.TabIndex = 1;
+        tableLayoutNote.ColumnCount = 2;
+        tableLayoutNote.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
+        tableLayoutNote.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
+        tableLayoutNote.Controls.Add(labelTitle, 0, 0);
+        tableLayoutNote.Controls.Add(textBoxTitle, 1, 0);
+        tableLayoutNote.Controls.Add(labelNote, 0, 1);
+        tableLayoutNote.Controls.Add(richTextBoxNote, 1, 1);
+        tableLayoutNote.Location = new Point(251, 6);
+        tableLayoutNote.Name = "tableLayoutNote";
+        tableLayoutNote.RowCount = 2;
+        tableLayoutNote.RowStyles.Add(new RowStyle(SizeType.Percent, 19.2156868F));
+        tableLayoutNote.RowStyles.Add(new RowStyle(SizeType.Percent, 80.78432F));
+        tableLayoutNote.Size = new Size(469, 255);
+        tableLayoutNote.TabIndex = 1;
         // 
-        // label1
+        // labelTitle
         // 
-        label1.AutoSize = true;
-        label1.Location = new Point(3, 0);
-        label1.Name = "label1";
-        label1.Size = new Size(44, 25);
-        label1.TabIndex = 0;
-        label1.Text = "Titel";
+        labelTitle.AutoSize = true;
+        labelTitle.Location = new Point(3, 0);
+        labelTitle.Name = "labelTitle";
+        labelTitle.Size = new Size(44, 25);
+        labelTitle.TabIndex = 0;
+        labelTitle.Text = "Titel";
         // 
-        // textBox1
+        // textBoxTitle
         // 
-        textBox1.Location = new Point(237, 3);
-        textBox1.Name = "textBox1";
-        textBox1.Size = new Size(229, 31);
-        textBox1.TabIndex = 1;
+        textBoxTitle.Location = new Point(237, 3);
+        textBoxTitle.Name = "textBoxTitle";
+        textBoxTitle.Size = new Size(229, 31);
+        textBoxTitle.TabIndex = 1;
         // 
-        // label2
+        // labelNote
         // 
-        label2.AutoSize = true;
-        label2.Location = new Point(3, 49);
-        label2.Name = "label2";
-        label2.Size = new Size(54, 25);
-        label2.TabIndex = 2;
-        label2.Text = "Notiz";
+        labelNote.AutoSize = true;
+        labelNote.Location = new Point(3, 49);
+        labelNote.Name = "labelNote";
+        labelNote.Size = new Size(54, 25);
+        labelNote.TabIndex = 2;
+        labelNote.Text = "Notiz";
         // 
-        // richTextBox1
+        // richTextBoxNote
         // 
-        richTextBox1.BorderStyle = BorderStyle.None;
-        richTextBox1.Location = new Point(237, 52);
-        richTextBox1.Name = "richTextBox1";
-        richTextBox1.Size = new Size(229, 200);
-        richTextBox1.TabIndex = 3;
-        richTextBox1.Text = "";
+        richTextBoxNote.BorderStyle = BorderStyle.None;
+        richTextBoxNote.Location = new Point(237, 52);
+        richTextBoxNote.Name = "richTextBoxNote";
+        richTextBoxNote.Size = new Size(229, 200);
+        richTextBoxNote.TabIndex = 3;
+        richTextBoxNote.Text = "";
         // 
-        // checkedListBox1
+        // checkedListBoxTodos
         // 
-        checkedListBox1.FormattingEnabled = true;
-        checkedListBox1.Location = new Point(235, 354);
-        checkedListBox1.Name = "checkedListBox1";
-        checkedListBox1.Size = new Size(463, 116);
-        checkedListBox1.TabIndex = 2;
+        checkedListBoxTodos.FormattingEnabled = true;
+        checkedListBoxTodos.Location = new Point(254, 353);
+        checkedListBoxTodos.Name = "checkedListBoxTodos";
+        checkedListBoxTodos.Size = new Size(463, 116);
+        checkedListBoxTodos.TabIndex = 2;
         // 
-        // checkBox1
+        // checkBoxTodos
         // 
-        checkBox1.AutoSize = true;
-        checkBox1.Location = new Point(235, 277);
-        checkBox1.Name = "checkBox1";
-        checkBox1.Size = new Size(121, 29);
-        checkBox1.TabIndex = 3;
-        checkBox1.Text = "checkBox1";
-        checkBox1.UseVisualStyleBackColor = true;
+        checkBoxTodos.AutoSize = true;
+        checkBoxTodos.Location = new Point(254, 276);
+        checkBoxTodos.Name = "checkBoxTodos";
+        checkBoxTodos.Size = new Size(117, 29);
+        checkBoxTodos.TabIndex = 3;
+        checkBoxTodos.Text = "Mit Todos";
+        checkBoxTodos.UseVisualStyleBackColor = true;
         // 
-        // textBox2
+        // textBoxTodoTitle
         // 
-        textBox2.Location = new Point(235, 312);
-        textBox2.Name = "textBox2";
-        textBox2.Size = new Size(316, 31);
-        textBox2.TabIndex = 4;
+        textBoxTodoTitle.Location = new Point(254, 311);
+        textBoxTodoTitle.Name = "textBoxTodoTitle";
+        textBoxTodoTitle.Size = new Size(316, 31);
+        textBoxTodoTitle.TabIndex = 4;
         // 
-        // button1
+        // buttonAddTodo
         // 
-        button1.Location = new Point(586, 310);
-        button1.Name = "button1";
-        button1.Size = new Size(112, 34);
-        button1.TabIndex = 5;
-        button1.Text = "button1";
-        button1.UseVisualStyleBackColor = true;
+        buttonAddTodo.Location = new Point(590, 309);
+        buttonAddTodo.Name = "buttonAddTodo";
+        buttonAddTodo.Size = new Size(127, 34);
+        buttonAddTodo.TabIndex = 5;
+        buttonAddTodo.Text = "Neu Todo";
+        buttonAddTodo.UseVisualStyleBackColor = true;
         // 
-        // button2
+        // buttonDeleteTodo
         // 
-        button2.Location = new Point(586, 492);
-        button2.Name = "button2";
-        button2.Size = new Size(112, 34);
-        button2.TabIndex = 6;
-        button2.Text = "button2";
-        button2.UseVisualStyleBackColor = true;
+        buttonDeleteTodo.Location = new Point(590, 491);
+        buttonDeleteTodo.Name = "buttonDeleteTodo";
+        buttonDeleteTodo.Size = new Size(127, 34);
+        buttonDeleteTodo.TabIndex = 6;
+        buttonDeleteTodo.Text = "Todo löschen";
+        buttonDeleteTodo.UseVisualStyleBackColor = true;
         // 
-        // button3
+        // buttonDeleteNote
         // 
-        button3.Location = new Point(129, 539);
-        button3.Name = "button3";
-        button3.Size = new Size(96, 34);
-        button3.TabIndex = 7;
-        button3.Text = "button3";
-        button3.UseVisualStyleBackColor = true;
+        buttonDeleteNote.Location = new Point(118, 539);
+        buttonDeleteNote.Name = "buttonDeleteNote";
+        buttonDeleteNote.Size = new Size(127, 34);
+        buttonDeleteNote.TabIndex = 7;
+        buttonDeleteNote.Text = "Notiz löschen";
+        buttonDeleteNote.UseVisualStyleBackColor = true;
         // 
-        // button4
+        // buttonAddNote
         // 
-        button4.Location = new Point(11, 538);
-        button4.Name = "button4";
-        button4.Size = new Size(101, 34);
-        button4.TabIndex = 8;
-        button4.Text = "button4";
-        button4.UseVisualStyleBackColor = true;
+        buttonAddNote.Location = new Point(11, 538);
+        buttonAddNote.Name = "buttonAddNote";
+        buttonAddNote.Size = new Size(101, 34);
+        buttonAddNote.TabIndex = 8;
+        buttonAddNote.Text = "Neu Notiz";
+        buttonAddNote.UseVisualStyleBackColor = true;
         // 
         // Form1
         // 
-        ClientSize = new Size(713, 594);
-        Controls.Add(button4);
-        Controls.Add(button3);
-        Controls.Add(button2);
-        Controls.Add(button1);
-        Controls.Add(textBox2);
-        Controls.Add(checkBox1);
-        Controls.Add(checkedListBox1);
-        Controls.Add(tableLayoutPanel1);
-        Controls.Add(listView1);
+        ClientSize = new Size(742, 594);
+        Controls.Add(buttonAddNote);
+        Controls.Add(buttonDeleteNote);
+        Controls.Add(buttonDeleteTodo);
+        Controls.Add(buttonAddTodo);
+        Controls.Add(textBoxTodoTitle);
+        Controls.Add(checkBoxTodos);
+        Controls.Add(checkedListBoxTodos);
+        Controls.Add(tableLayoutNote);
+        Controls.Add(listViewNotes);
         Name = "Form1";
         StartPosition = FormStartPosition.CenterScreen;
         Text = "NoteCommander";
-        tableLayoutPanel1.ResumeLayout(false);
-        tableLayoutPanel1.PerformLayout();
+        tableLayoutNote.ResumeLayout(false);
+        tableLayoutNote.PerformLayout();
         ResumeLayout(false);
         PerformLayout();
     }
@@ -169,17 +169,17 @@ partial class Form1
         base.Dispose(disposing);
     }
 
-    private ListView listView1;
-    private TableLayoutPanel tableLayoutPanel1;
-    private Label label1;
-    private TextBox textBox1;
-    private Label label2;
-    private RichTextBox richTextBox1;
-    private CheckedListBox checkedListBox1;
-    private CheckBox checkBox1;
-    private TextBox textBox2;
-    private Button button1;
-    private Button button2;
-    private Button button3;
-    private Button button4;
+    private ListView listViewNotes;
+    private TableLayoutPanel tableLayoutNote;
+    private Label labelTitle;
+    private TextBox textBoxTitle;
+    private Label labelNote;
+    private RichTextBox richTextBoxNote;
+    private CheckedListBox checkedListBoxTodos;
+    private CheckBox checkBoxTodos;
+    private TextBox textBoxTodoTitle;
+    private Button buttonAddTodo;
+    private Button buttonDeleteTodo;
+    private Button buttonDeleteNote;
+    private Button buttonAddNote;
 }
