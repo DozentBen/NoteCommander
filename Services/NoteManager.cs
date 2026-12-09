@@ -1,14 +1,14 @@
 using Exceptions;
 using Models.Interfaces;
-using Spectre.Console;
+using System.ComponentModel;
 
 namespace Services;
 
 public class NoteManager
 {
-    private List<INote> _notesList = new List<INote>();
+    private BindingList<INote> _notesList = new BindingList<INote>();
 
-    public List<INote> NotesList
+    public BindingList<INote> NotesList
     {
         get => _notesList;
     }
@@ -28,33 +28,4 @@ public class NoteManager
     {
         //TODO: implement method
     }
-
-    public void Display()
-    {
-        var table = new Table();
-
-        table.AddColumn("Title");
-        table.AddColumn("Content");
-        table.AddColumn("Date");
-
-        // Notizen als Tabellenzeilen einfügen
-        foreach (var note in _notesList)
-        {
-            table.AddRow(
-                note.Title,
-                note.Content,
-                note.Date.ToString()
-            );
-        }
-        // Tabelle ausgeben
-        AnsiConsole.Write(table);
-    }
-
-    public INote GetNote(int index)
-    {
-        //TODO: implement method
-        return null;
-    }
-
-
 }

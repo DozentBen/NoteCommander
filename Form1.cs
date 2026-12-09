@@ -1,6 +1,7 @@
 using Services;
 using System.Windows.Forms;
 using Microsoft.VisualBasic;
+using Models;
 
 public partial class Form1 : Form
 {
@@ -18,6 +19,8 @@ public partial class Form1 : Form
 
         listBoxNotes.DataSource = noteManagerBindingSource;
 
+        textBoxTitle.DataBindings.Add("Text", noteManagerBindingSource, "Title");
+        richTextBoxNote.DataBindings.Add("Text", noteManagerBindingSource, "Content");
 
     }
 
@@ -45,9 +48,9 @@ public partial class Form1 : Form
 
         if (!string.IsNullOrEmpty(title))
         {
-            textBoxTitle.Text = title;
+            _noteManager.AddNote(new Note { Title = title, Content = "" });            
+            checkBoxTodos.Checked = false;
+            enableTodoControls(false);
         }
-        checkBoxTodos.Checked = false;
-        enableTodoControls(false);
     }
 }
