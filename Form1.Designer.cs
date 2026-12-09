@@ -4,7 +4,7 @@ partial class Form1
 
     private void InitializeComponent()
     {
-        listViewNotes = new ListView();
+        listBoxNotes = new ListBox();
         tableLayoutNote = new TableLayoutPanel();
         labelTitle = new Label();
         textBoxTitle = new TextBox();
@@ -22,11 +22,10 @@ partial class Form1
         // 
         // listViewNotes
         // 
-        listViewNotes.Location = new Point(12, 6);
-        listViewNotes.Name = "listViewNotes";
-        listViewNotes.Size = new Size(233, 520);
-        listViewNotes.TabIndex = 0;
-        listViewNotes.UseCompatibleStateImageBehavior = false;
+        listBoxNotes.Location = new Point(12, 6);
+        listBoxNotes.Name = "listBoxNotes";
+        listBoxNotes.Size = new Size(233, 520);
+        listBoxNotes.TabIndex = 0;
         // 
         // tableLayoutNote
         // 
@@ -154,7 +153,7 @@ partial class Form1
         Controls.Add(checkBoxTodos);
         Controls.Add(checkedListBoxTodos);
         Controls.Add(tableLayoutNote);
-        Controls.Add(listViewNotes);
+        Controls.Add(listBoxNotes);
         Name = "Form1";
         StartPosition = FormStartPosition.CenterScreen;
         Text = "NoteCommander";
@@ -172,7 +171,7 @@ partial class Form1
         base.Dispose(disposing);
     }
 
-    private ListView listViewNotes;
+    private ListBox listBoxNotes;
     private TableLayoutPanel tableLayoutNote;
     private Label labelTitle;
     private TextBox textBoxTitle;

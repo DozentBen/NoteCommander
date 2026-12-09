@@ -12,6 +12,13 @@ public partial class Form1 : Form
         InitializeComponent();
         enableTodoControls(false);
         checkBoxTodos.Checked = false;
+
+        BindingSource noteManagerBindingSource = new BindingSource();
+        noteManagerBindingSource.DataSource = _noteManager.NotesList;
+
+        listBoxNotes.DataSource = noteManagerBindingSource;
+
+
     }
 
     private void checkBoxTodos_CheckedChanged(object sender, EventArgs e)

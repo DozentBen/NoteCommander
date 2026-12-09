@@ -8,6 +8,11 @@ public class NoteManager
 {
     private List<INote> _notesList = new List<INote>();
 
+    public List<INote> NotesList
+    {
+        get => _notesList;
+    }
+
     public void AddNote(INote note)
     {
         var titleExists = _notesList.Any(theNote => theNote.Title == note.Title);
