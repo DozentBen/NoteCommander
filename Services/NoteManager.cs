@@ -11,6 +11,7 @@ public class NoteManager
     public BindingList<INote> NotesList
     {
         get => _notesList;
+        set => _notesList = value;
     }
 
     public void AddNote(INote note)
